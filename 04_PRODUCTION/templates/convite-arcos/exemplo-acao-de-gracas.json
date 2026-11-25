@@ -1,0 +1,114 @@
+[
+ {
+  "arquivo": "post-culto-celebracao-acao-de-gracas-v1.png",
+  "formato": "feed",
+  "papel": "areia",
+  "faixa": 0.3,
+  "arcos": 5,
+  "marcadagua": "Ação de Graças",
+  "sobretitulo": "Culto de",
+  "titulo1": "Ação de",
+  "titulo2": "Graças",
+  "versiculo": "Saiamos ao seu encontro, com ações de graças, vitoriemo-lo com salmos.",
+  "referencia": "Salmos 95:2",
+  "dia": "26",
+  "mes": "Nov",
+  "hora": "19h30",
+  "endereco": "Rua Jerivá, 5 · Águas Claras/DF",
+  "nota": "Após o culto, haverá um jantar compartilhado de comunhão.",
+  "tit": 2.8,
+  "off": 1.2,
+  "vw": 16.5,
+  "dia_tam": 3.0,
+  "md": 5.6,
+  "mdtop": 4.2,
+  "ramo": 2.3,
+  "ramo_y": 13.5,
+  "fotos": [
+   {
+    "arquivo": "06_MEDIA/fotos/tratadas/2026-03-29-culto-celebracao/DSC01106.jpg",
+    "foco_x": 0.45,
+    "foco_y": 0.38
+   },
+   {
+    "arquivo": "06_MEDIA/fotos/tratadas/2026-08-30-culto-celebracao/AKZ09288.jpg",
+    "foco_x": 0.52,
+    "foco_y": 0.4
+   },
+   {
+    "arquivo": "06_MEDIA/fotos/tratadas/2026-05-31-culto-celebracao/DSC05073.jpg",
+    "foco_x": 0.46,
+    "foco_y": 0.3
+   },
+   {
+    "arquivo": "06_MEDIA/fotos/tratadas/2026-09-20-culto-celebracao/AKZ06594.jpg",
+    "foco_x": 0.5,
+    "foco_y": 0.36
+   },
+   {
+    "arquivo": "06_MEDIA/fotos/tratadas/2026-10-25-culto-celebracao-19-anos/AKZ07885.jpg",
+    "foco_x": 0.5,
+    "foco_y": 0.42
+   }
+  ],
+  "mes_topo": 0.3,
+  "nota_tam": 1.08,
+  "duotone": true
+ },
+ {
+  "arquivo": "story-culto-celebracao-acao-de-gracas-v1.png",
+  "formato": "story",
+  "papel": "areia",
+  "faixa": 0.26,
+  "arcos": 5,
+  "marcadagua": "Ação de Graças",
+  "sobretitulo": "Culto de",
+  "titulo1": "Ação de",
+  "titulo2": "Graças",
+  "versiculo": "Saiamos ao seu encontro, com ações de graças, vitoriemo-lo com salmos.",
+  "referencia": "Salmos 95:2",
+  "dia": "26",
+  "mes": "Nov",
+  "hora": "19h30",
+  "endereco": "Rua Jerivá, 5 · Águas Claras/DF",
+  "nota": "Após o culto, haverá um jantar compartilhado de comunhão.",
+  "tit": 2.9,
+  "off": 1.2,
+  "vw": 16.5,
+  "dia_tam": 3.0,
+  "md": 5.2,
+  "mdtop": 5.5,
+  "ramo": 2.3,
+  "ramo_y": 10.0,
+  "fotos": [
+   {
+    "arquivo": "06_MEDIA/fotos/tratadas/2026-03-29-culto-celebracao/DSC01106.jpg",
+    "foco_x": 0.45,
+    "foco_y": 0.38
+   },
+   {
+    "arquivo": "06_MEDIA/fotos/tratadas/2026-08-30-culto-celebracao/AKZ09288.jpg",
+    "foco_x": 0.52,
+    "foco_y": 0.4
+   },
+   {
+    "arquivo": "06_MEDIA/fotos/tratadas/2026-05-31-culto-celebracao/DSC05073.jpg",
+    "foco_x": 0.46,
+    "foco_y": 0.3
+   },
+   {
+    "arquivo": "06_MEDIA/fotos/tratadas/2026-09-20-culto-celebracao/AKZ06594.jpg",
+    "foco_x": 0.5,
+    "foco_y": 0.36
+   },
+   {
+    "arquivo": "06_MEDIA/fotos/tratadas/2026-10-25-culto-celebracao-19-anos/AKZ07885.jpg",
+    "foco_x": 0.5,
+    "foco_y": 0.42
+   }
+  ],
+  "mes_topo": 0.3,
+  "nota_tam": 1.08,
+  "duotone": true
+ }
+]

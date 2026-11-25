@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:AX;src:url('file://__F__/Archivo_Expanded-Bold.ttf');font-weight:700}
+@font-face{font-family:AX;src:url('file://__F__/Archivo_Expanded-Medium.ttf');font-weight:500}
+@font-face{font-family:MS;src:url('file://__F__/Montserrat-Regular.ttf');font-weight:400}
+@font-face{font-family:MS;src:url('file://__F__/Montserrat-Medium.ttf');font-weight:500}
+@font-face{font-family:MS;src:url('file://__F__/Montserrat-SemiBold.ttf');font-weight:600}
+@font-face{font-family:MSI;src:url('file://__F__/Montserrat-MediumItalic.ttf');font-weight:500;font-style:italic}
+
+:root{
+  --areia:__AREIA__; --tinta:__TINTA__; --marca:__MARCA__;
+  --profunda:__PROFUNDA__; --apoio:__APOIO__;
+  --fundo:__FUNDO__; --corpo:__CORPO__; --titulo:__TITULO__; --mini:__MINI__;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:__W__px;height:__H__px}
+body{background:var(--fundo);font-family:MS;overflow:hidden;position:relative}
+
+/* ---- textura: listras verticais finíssimas + grão ---- */
+.listras{position:absolute;inset:0;
+  background:repeating-linear-gradient(90deg,
+    rgba(0,0,0,.022) 0 2px, rgba(0,0,0,0) 2px 14px);
+  mix-blend-mode:multiply}
+.listras.claro{background:repeating-linear-gradient(90deg,
+    rgba(255,255,255,.05) 0 2px, rgba(255,255,255,0) 2px 14px);mix-blend-mode:screen}
+.grao{position:absolute;inset:0;opacity:.30;mix-blend-mode:multiply}
+.grao.claro{mix-blend-mode:screen;opacity:.16}
+.vinheta{position:absolute;inset:0;
+  background:radial-gradient(130% 95% at 50% 42%, rgba(0,0,0,0) 48%, rgba(0,0,0,.10) 100%)}
+
+/* ---- marca d'água: o próprio título, gigante, sangrando ---- */
+.marcadagua{position:absolute;left:50%;top:__MDTOP__px;transform:translateX(-50%);
+  font-family:AX;font-weight:700;font-size:__MD__px;line-height:.86;white-space:nowrap;
+  color:var(--titulo);opacity:.040;letter-spacing:-.03em;pointer-events:none;z-index:0}
+
+.quadro{z-index:2;position:absolute;left:0;right:0;top:0;height:calc(100% - __FH__px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:__PADT__px __PADX__px __PADB__px}
+
+.logo{width:__LOGO__px;margin-bottom:__S8__px}
+.sobre{font-weight:600;font-size:__SOBRE__px;letter-spacing:.30em;
+  color:var(--mini);text-transform:uppercase;margin-bottom:__S3__px}
+
+.titulo{font-family:AX;font-weight:700;color:var(--titulo);
+  font-size:__TIT__px;line-height:.92;letter-spacing:-.025em;text-align:center}
+.titulo .l2{display:block;margin-left:__OFF__px}
+
+.fio{width:__FIO__px;height:2px;background:var(--apoio);margin:__S8__px 0}
+
+/* ---- linha de informação: versículo | divisor | data ---- */
+.linha{display:flex;align-items:stretch;gap:__S6__px;justify-content:center;
+  width:100%}
+.verso{flex:1 1 0;min-width:0;text-align:right;align-self:center}
+.verso p{font-family:MSI;font-style:italic;font-weight:500;
+  font-size:__VERS__px;line-height:1.42;color:var(--corpo)}
+.verso span{display:block;margin-top:__S2__px;font-family:MS;font-weight:600;
+  font-size:__REF__px;letter-spacing:.22em;color:var(--mini);text-transform:uppercase}
+.divisor{width:2px;background:var(--apoio);opacity:.65;align-self:stretch}
+.data{flex:0 0 auto;align-self:center;display:flex;align-items:flex-start;gap:__S3__px}
+.data .dia{font-family:AX;font-weight:700;font-size:__DIA__px;line-height:.80;
+  color:var(--titulo);letter-spacing:-.04em}
+.data .mes{font-family:AX;font-weight:500;font-size:__MES__px;line-height:1.08;
+  color:var(--corpo);letter-spacing:.02em;text-transform:uppercase;
+  padding-top:__MESTOP__px}
+.data .mes b{display:block;font-weight:700;color:var(--titulo)}
+
+.local{margin-top:__S8__px;text-align:center}
+.local .rot{font-weight:600;font-size:__REF__px;letter-spacing:.22em;
+  color:var(--mini);text-transform:uppercase}
+.local .end{margin-top:__S2__px;font-weight:500;font-size:__LOC__px;
+  color:var(--corpo);letter-spacing:.01em}
+.nota{margin-top:__S6__px;text-align:center;font-weight:500;font-size:__NOTA__px;
+  line-height:1.45;color:var(--corpo);max-width:__NW__px}
+
+/* ---- vetores de apoio ---- */
+.ramo{position:absolute;width:__RAMO__px;opacity:.42;color:var(--apoio);z-index:1}
+.ramo.e{left:__RX__px;bottom:__RY__px}
+.ramo.d{right:__RX__px;bottom:__RY__px;transform:scaleX(-1)}
+
+/* ---- arcos de foto no rodapé ---- */
+.arcos{z-index:3;position:absolute;left:0;bottom:0;width:__W__px;height:__FH__px;
+  display:flex;gap:__GAP__px;filter:drop-shadow(0 -14px 26px rgba(36,45,51,.22))}
+.arco{flex:1;overflow:hidden;border-radius:__ARCO__px __ARCO__px 0 0;position:relative}
+.arco img{position:absolute;height:100%;max-width:none;left:50%;top:0;
+  transform:translateX(-50%)}
+.arcos .borda{position:absolute;inset:0;pointer-events:none}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="g">
+  <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+  <feColorMatrix type="saturate" values="0"/>
+</filter></svg>
+<div class="listras __CLARO__"></div>
+<div class="grao __CLARO__" style="filter:url(#g)"></div>
+<div class="vinheta"></div>
+<div class="marcadagua">__MDTXT__</div>
+
+<svg class="ramo e" viewBox="0 0 120 300" fill="none" stroke="currentColor"
+     stroke-width="3" stroke-linecap="round">
+  <path d="M60 296 C60 220 58 150 52 86"/>
+  <path d="M53 96 C30 86 20 66 20 44 C44 48 56 66 57 90"/>
+  <path d="M55 140 C32 130 22 110 22 88 C46 92 58 110 59 134"/>
+  <path d="M58 186 C35 176 25 156 25 134 C49 138 61 156 62 180"/>
+  <path d="M56 96 C78 84 88 64 88 42 C64 46 54 66 54 90"/>
+  <path d="M58 142 C80 130 90 110 90 88 C66 92 56 112 56 136"/>
+  <path d="M60 188 C82 176 92 156 92 134 C68 138 58 158 58 182"/>
+</svg>
+<svg class="ramo d" viewBox="0 0 120 300" fill="none" stroke="currentColor"
+     stroke-width="3" stroke-linecap="round">
+  <path d="M60 296 C60 220 58 150 52 86"/>
+  <path d="M53 96 C30 86 20 66 20 44 C44 48 56 66 57 90"/>
+  <path d="M55 140 C32 130 22 110 22 88 C46 92 58 110 59 134"/>
+  <path d="M58 186 C35 176 25 156 25 134 C49 138 61 156 62 180"/>
+  <path d="M56 96 C78 84 88 64 88 42 C64 46 54 66 54 90"/>
+  <path d="M58 142 C80 130 90 110 90 88 C66 92 56 112 56 136"/>
+  <path d="M60 188 C82 176 92 156 92 134 C68 138 58 158 58 182"/>
+</svg>
+
+<div class="quadro">
+  <img class="logo" src="file://__LOGOSRC__">
+  <div class="sobre">__C_SOBRE__</div>
+  <div class="titulo">__T1__<span class="l2">__T2__</span></div>
+  <div class="fio"></div>
+  <div class="linha">
+    <div class="verso"><p>“__VERSO__”</p><span>__REFER__</span></div>
+    <div class="divisor"></div>
+    <div class="data"><div class="dia">__C_DIA__</div>
+      <div class="mes">__C_MES__<b>__C_HORA__</b></div></div>
+  </div>
+  <div class="local"><div class="rot">Local</div><div class="end">__END__</div></div>
+  <div class="nota">__C_NOTA__</div>
+</div>
+
+<div class="arcos">__ARCOS__</div>
+</body></html>

@@ -1,0 +1,24 @@
+[
+ {
+  "arquivo": "story-culto-oracao-aviso-v1.png",
+  "formato": "story",
+  "fundo": "marca",
+  "logo": "logo-h-branco-v1.png",
+  "logo_largura": 0.3,
+  "sobretitulo": "Aviso",
+  "titulo": "Hoje não haverá culto de oração",
+  "titulo_tam": "3xl",
+  "destaque": "25 de novembro",
+  "destaque_tam": "2xl",
+  "subdestaque": "Quarta-feira",
+  "nota": [
+   "Nos encontramos amanhã, no Culto de Ação de Graças, às 19h30."
+  ],
+  "foto": "06_MEDIA/fotos/tratadas/2026-10-18-culto-celebracao/AKZ06962.jpg",
+  "veu_degrau": 0.35,
+  "modo": "multiplicar",
+  "veu_min": 0.75,
+  "foco_y": 0.62,
+  "desfoque": 0.022
+ }
+]
