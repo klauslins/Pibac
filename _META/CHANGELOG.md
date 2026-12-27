@@ -7,6 +7,29 @@ status: ativo
 atualizado: 2026-12-26
 ---
 
+## 2026-12-26 — _PUBLISH-READY esvaziada: aviso vencido nao mora na fila de publicacao
+
+A pasta `05_EXPORTS/_PUBLISH-READY/` guardava quatro pecas de novembro, de coisas
+que ja tinham acontecido: o convite do Culto de Acao de Gracas (26/11, quinta), a
+versao story do mesmo convite, a narracao em `.wav` e o aviso
+`story-culto-oracao-aviso-v1.png`.
+
+O aviso era o problema. Ele diz **"hoje nao havera Culto de Oracao"** e foi correto
+no dia: a igreja cancelou a quarta de oracao, 25/11, porque o Culto de Acao de Gracas
+era na quinta, 26/11. Mas a `_PUBLISH-READY` significa "aprovado, pronto para
+publicar". Uma peca de validade de um dia parada ali tem cara de aprovada, e quem
+abrir a pasta procurando o que postar pode anunciar o cancelamento de um culto que
+vai acontecer normalmente.
+
+As quatro foram para `05_EXPORTS/acao-de-gracas-2026-11/` (os PNG em
+`social/instagram/`, a narracao na raiz da campanha), pela tabela da secao 3 do
+AGENTS.md. A `_PUBLISH-READY` ficou com o `.gitkeep` so, livre para a proxima peca
+aprovada. O validador perdeu os quatro erros de publicacao.
+
+**Para o calendario de 2027:** quando o Culto de Acao de Gracas cai na quinta, a
+**quarta de oracao da mesma semana nao acontece**. Nao anunciar os dois, e confirmar
+com a secretaria antes de montar a semana.
+
 ## 2026-12-26 — cverif: o aviso a secretaria deixa de depender de uma frase literal
 
 O `cverif` comparava a resposta da IA com o texto exato "verificar com a secretaria".
