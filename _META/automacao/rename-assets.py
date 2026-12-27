@@ -42,6 +42,7 @@ KNOWN_EXTENSIONS = {
     ".ai", ".psd", ".indd", ".fig",
     ".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg",
     ".mp4", ".mov", ".webm",
+    ".mp3", ".wav", ".m4a", ".aac",
     ".pdf", ".tif", ".tiff", ".eps",
     ".docx", ".doc", ".md",
     ".ttf", ".otf", ".woff", ".woff2",

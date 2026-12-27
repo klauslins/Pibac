@@ -7,6 +7,35 @@ status: ativo
 atualizado: 2026-12-26
 ---
 
+## 2026-12-26 — Nomenclatura: de 36 erros e 941 avisos para 1 e 6
+
+Varredura do `validar-projeto.py` em todo o projeto. O que mudou:
+
+- **1571 sidecars `._*`** do macOS para a Lixeira, e mais 359 e 6 que voltaram
+  no mesmo dia. Eles voltam sempre no exFAT: virou script,
+  `_META/automacao/limpar-sidecars.py`.
+- **Painel 2027**: `modeloA`/`modeloB` viraram `modelo-a`/`modelo-b`, os dois
+  `FINAL` ganharam versao numerada, e os 13 sem `-vN` foram pelo rename.
+- **Pasta do clipe dos adolescentes** em `06_MEDIA/videos/`: a pasta chamava-se
+  `Video Musica dos Adolecentes ` (com espaco no fim e erro de digitacao) e
+  tinha arquivos com acento, espaco e extensao em maiuscula. Virou
+  `video-musica-adolescentes/cenas-osmo/`. Conferido antes que **nenhum
+  `.prproj` ou `.aep` do projeto referencia esses arquivos** — por isso foi
+  seguro renomear material de captacao.
+- **Cinco fotos de WhatsApp** da acao de gracas e dois nomes soltos
+  (`audio-final-tratado`, `_COMO-IMPRIMIR.md`) normalizados.
+
+### O que ficou de proposito
+
+- `copy-obra-novo-templo-2026-12-10-v1.md` — **unico erro restante, e falso
+  positivo**: o validador le o "novo" de "novo templo" como versionamento
+  informal. O nome esta certo; quem precisa melhorar e a regra.
+- Seis avisos de arquivos sem `-vN` que **sao citados dentro de peca ou de
+  documento**: `foto-biblia-joao.jpg`, `foto-pastor-pregacao.jpg` e
+  `logo-branco.png` aparecem nos HTML dos stories de Natal; `qr-pix-campanha`
+  e o resumo de pregacao, em README e copy. Renomear sem reescrever quem os
+  cita quebra a peca. Fica para uma rodada com tempo de re-renderizar.
+
 ## 2026-12-26 — _PUBLISH-READY esvaziada: aviso vencido nao mora na fila de publicacao
 
 A pasta `05_EXPORTS/_PUBLISH-READY/` guardava quatro pecas de novembro, de coisas

@@ -5412,13 +5412,13 @@
       "updated_at": "2026-12-26"
     },
     {
-      "id": "08_MASTERS/natal-2026/cartaz-musical-natal-4x-magnific.jpg",
+      "id": "08_MASTERS/natal-2026/cartaz-musical-natal-original-v1.jpg",
       "type": "cartaz",
       "file_type": "export",
-      "file": "08_MASTERS/natal-2026/cartaz-musical-natal-4x-magnific.jpg",
+      "file": "08_MASTERS/natal-2026/cartaz-musical-natal-original-v1.jpg",
       "extension": "jpg",
-      "size_bytes": 9337813,
-      "hash_md5": "9190e39b3a52cade5efb20519c52eced",
+      "size_bytes": 326299,
+      "hash_md5": "9f6db978c54e7682d3bafdcaa0b60532",
       "version": 1,
       "in_git": false,
       "status": "draft",
@@ -5433,10 +5433,10 @@
       "updated_at": "2026-12-26"
     },
     {
-      "id": "08_MASTERS/natal-2026/cena-9x16-2160x3840.png",
+      "id": "08_MASTERS/natal-2026/cena-9x16-2160x3840-v1.png",
       "type": "cena",
       "file_type": "export",
-      "file": "08_MASTERS/natal-2026/cena-9x16-2160x3840.png",
+      "file": "08_MASTERS/natal-2026/cena-9x16-2160x3840-v1.png",
       "extension": "png",
       "size_bytes": 12574430,
       "hash_md5": "e69a04854890e444deaaabb81fdff7ae",
@@ -5454,13 +5454,13 @@
       "updated_at": "2026-12-26"
     },
     {
-      "id": "08_MASTERS/natal-2026/cartaz-musical-natal-original.jpg",
+      "id": "08_MASTERS/natal-2026/cartaz-musical-natal-4x-magnific-v1.jpg",
       "type": "cartaz",
       "file_type": "export",
-      "file": "08_MASTERS/natal-2026/cartaz-musical-natal-original.jpg",
+      "file": "08_MASTERS/natal-2026/cartaz-musical-natal-4x-magnific-v1.jpg",
       "extension": "jpg",
-      "size_bytes": 326299,
-      "hash_md5": "9f6db978c54e7682d3bafdcaa0b60532",
+      "size_bytes": 9337813,
+      "hash_md5": "9190e39b3a52cade5efb20519c52eced",
       "version": 1,
       "in_git": false,
       "status": "draft",
