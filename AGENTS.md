@@ -4,7 +4,7 @@ cliente: pibac
 titulo: AGENTS.md
 usar_quando: sempre, antes de qualquer tarefa neste projeto
 status: ativo
-atualizado: 2026-09-17
+atualizado: 2026-12-09
 ---
 
 # AGENTS.md — Instruções para Agentes de IA
@@ -22,7 +22,7 @@ atualizado: 2026-09-17
 | **Comunicação** | Akza |
 | **Segmento** | Igreja evangélica batista — Convenção Batista Brasileira (CBB), Águas Claras/DF |
 | **Denominação** | Batista. Integra a CBB e a Convenção Batista do Planalto Central (CBPC) |
-| **Pastor presidente** | Pr. Moisés Gonçalves — eleito em 19/07/2020, empossado em 31/10/2020 |
+| **Pastor presidente** | Pr. Moisés Ferreira — eleito em 19/07/2020, empossado em 31/10/2020 |
 | **Aprovação de conteúdo** | #CONFIRMAR — quem assina o "pode publicar" (pastor? secretaria? líder de comunicação?) |
 | **Site** | pibaguasclaras.org.br |
 | **Instagram** | [@pib.aguasclaras](https://www.instagram.com/pib.aguasclaras) |
@@ -59,7 +59,8 @@ só cobra santidade sem a promessa também.
 | Quarta | Manhã de Oração | 8h–10h |
 | Quarta | Culto de Oração | 19h30 |
 | Sábado | Embaixadores e Mensageiras do Rei | 9h–11h |
-| Domingo | Escola Bíblica Dominical (EBD) | 9h–11h30 |
+| Domingo | Culto Matutino | 9h–10h |
+| Domingo | Escola Bíblica Dominical (EBD) | 10h–11h30 |
 | Domingo | Culto de Celebração | 18h–20h |
 
 ### Frentes e ministérios documentados no site
@@ -126,8 +127,9 @@ que horas, onde**.
    situação de saúde ou financeira) em peça pública. Pedido de oração e
    testemunho só vão ao ar com consentimento explícito e registrado.
 10. **NÃO** cite versículo sem conferir o texto e a referência na versão adotada
-    pela igreja (#CONFIRMAR qual — ARA, NVI, ACF…). Versículo errado em peça
-    impressa é erro que não se corrige depois. **Exceção com forma fixa:** o
+    pela igreja, que é a **RA — Almeida Revista e Atualizada**. Nela o nome
+    divino é impresso em caixa alta (SENHOR); mantenha assim nas peças.
+    Versículo errado em peça impressa é erro que não se corrige depois. **Exceção com forma fixa:** o
     versículo tema de 2026 (Josué 3:5) já está escrito nas peças oficiais como
     *"Santificai-vos, porque amanhã o Senhor fará maravilhas no meio de vós."*
     Use exatamente essa redação — não troque por outra tradução no meio da
@@ -151,10 +153,11 @@ que horas, onde**.
 | Export para impressão | `05_EXPORTS/[campanha]/print/` |
 | Export para web | `05_EXPORTS/[campanha]/web/` |
 | Peça aprovada, pronta para publicar | `05_EXPORTS/_PUBLISH-READY/` |
-| Foto bruta de culto ou evento | `06_MEDIA/fotos/originais/` *(fora do Git)* |
+| Foto editada de culto ou evento | `06_MEDIA/fotos/tratadas/` *(fora do Git)* |
+| RAW da câmera | `06_MEDIA/fotos/originais/` *(fora do Git)* |
 | Foto tratada | `06_MEDIA/fotos/tratadas/` |
 | Vídeo bruto | `06_MEDIA/videos/brutos/` *(fora do Git)* |
-| Vídeo editado (PIBAC TV, cortes de mensagem) | `06_MEDIA/videos/editados/` |
+| Vídeo editado (PIBAC TV, cortes de mensagem) | `06_MEDIA/videos/editados/` *(fora do Git)* |
 | Roteiro de vídeo | `03_CONTENT/roteiros/[YYYY-MM]/` |
 | Roteiro de cobertura de um culto | `03_CONTENT/roteiros/[YYYY-MM]/roteiro-cobertura-[aaaa-mm-dd].md` |
 | Copy para social | `03_CONTENT/copy/social/` |
@@ -235,7 +238,7 @@ bash _META/automacao/publish-pipeline.sh [campanha]
   pessoal de membro) — aqui elas não são cuidado interno, são exposição pública.
 - **Git LFS** para `.ai`, `.eps`, `.psd`, `.pdf`, `.tif`, `.mp4`, `.mov`.
 - **Disco exFAT:** `core.filemode=false` já configurado. Não altere.
-- **Nunca** commite `08_MASTERS/`, `06_MEDIA/videos/brutos/` ou `06_MEDIA/fotos/originais/`.
+- **Nunca** commite `08_MASTERS/`, `06_MEDIA/videos/brutos/`, `06_MEDIA/fotos/originais/`, `06_MEDIA/fotos/tratadas/` ou `06_MEDIA/videos/editados/`.
 - Commits em português, no imperativo: `adiciona roteiros de outubro`.
 
 📖 [`_META/VERSIONAMENTO.md`](_META/VERSIONAMENTO.md)

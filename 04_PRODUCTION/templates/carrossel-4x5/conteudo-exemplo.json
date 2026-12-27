@@ -1,0 +1,45 @@
+{
+  "nome": "carrossel-batismo-por-que",
+  "versao": 4,
+  "arroba": "@PIB.AGUASCLARAS",
+  "capa": {
+    "titulo": ["POR QUE", "O BATISMO", "IMPORTA?"],
+    "versiculo": "“Fomos, pois, sepultados com ele na morte pelo batismo; para que, como Cristo foi ressuscitado dentre os mortos pela glória do Pai, assim também andemos nós em novidade de vida.” — Romanos 6:4"
+  },
+  "laminas": [
+    {
+      "tipo": "texto",
+      "titulo": ["1. UM ATO DE", "OBEDIÊNCIA."],
+      "corpo": "Jesus foi batizado e mandou que seus discípulos também fossem. Quem dá esse passo diz sim ao que Ele ensinou."
+    },
+    {
+      "tipo": "foto-bloco",
+      "titulo": ["2. CONFISSÃO", "PÚBLICA."],
+      "corpo": "No batismo, a fé que nasceu no coração é declarada diante da igreja: Jesus Cristo é o Senhor da minha vida.",
+      "fotos": [
+        {"arquivo": "06_MEDIA/fotos/tratadas/2026-10-25-batismo-19-anos/AKZ09328.jpg", "foco": [0.8, 0.5]}
+      ]
+    },
+    {
+      "tipo": "foto-topo",
+      "titulo": ["3. O SINAL DE", "VIDA NOVA."],
+      "corpo": "O batismo não salva: mostra o que Cristo já fez. Descer às águas é morrer para o pecado; sair delas, viver para Deus.",
+      "fotos": [
+        {"arquivo": "06_MEDIA/fotos/tratadas/2026-10-25-batismo-19-anos/AKZ09334.jpg", "foco": [0.5, 0.33]}
+      ]
+    },
+    {
+      "tipo": "dois-quadros",
+      "titulo": ["4. A ALEGRIA", "DA IGREJA."],
+      "corpo": "Cada batismo é celebrado em comunhão. A igreja se alegra, acolhe e caminha junto com quem começa.",
+      "fotos": [
+        {"arquivo": "06_MEDIA/fotos/tratadas/2026-10-25-batismo-19-anos/AKZ09363.jpg", "foco": [0.455, 0.457], "zoom": 1.1},
+        {"arquivo": "06_MEDIA/fotos/tratadas/2026-10-25-batismo-19-anos/AKZ09329.jpg", "foco": [0.58, 0.36], "zoom": 1.25}
+      ]
+    }
+  ],
+  "chamada": {
+    "titulo": ["QUER", "DAR ESSE", "PASSO?", "A GENTE", "CAMINHA", "COM VOCÊ."],
+    "corpo": ["Fale com a gente pelo WhatsApp:", "(61) 99118-4691"]
+  }
+}

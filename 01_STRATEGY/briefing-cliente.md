@@ -4,7 +4,7 @@ cliente: pibac
 titulo: Briefing
 usar_quando: precisar do contexto geral da igreja
 status: parcial
-atualizado: 2026-09-17
+atualizado: 2026-12-26
 ---
 
 # Briefing — Primeira Igreja Batista de Águas Claras
@@ -30,7 +30,7 @@ atualizado: 2026-09-17
 | **Sigla** | PIBAC |
 | **CNPJ** | 09.392.888/0001-20 |
 | **Denominação** | Batista — Convenção Batista Brasileira (CBB) e Convenção Batista do Planalto Central (CBPC) |
-| **Pastor presidente** | Pr. Moisés Gonçalves |
+| **Pastor presidente** | Pr. Moisés Ferreira |
 | **Contato de comunicação** | #CONFIRMAR |
 | **Quem aprova publicação** | #CONFIRMAR |
 | **Endereço** | Rua Jerivá, nº 5, Águas Claras/DF — CEP 71928-360 |
@@ -47,8 +47,51 @@ atualizado: 2026-09-17
 > "DE"; o repositório usava "em", que tinha vindo do `<title>` do site. Todo o
 > material foi corrigido.
 >
-> O `<title>` e os metadados do site **continuam com "em"** — vale corrigir lá,
-> porque é o que aparece no Google e no compartilhamento de link.
+> ~~O `<title>` e os metadados do site continuam com "em".~~
+> **Corrigido em 09/12/2026:** as 44 páginas reescritas no painel de SEO do Wix
+> usam "de". O site, o CNPJ, o perfil no Google e o rodapé agora dizem a mesma
+> coisa. Confirmado de novo com o cliente na mesma data.
+
+> [!NOTE]
+> **CNPJ conferido na Receita Federal em 18/12/2026.** Razão social
+> **PRIMEIRA IGREJA BATISTA DE AGUAS CLARAS**, situação **ATIVA** desde
+> 14/01/2008, Associação Privada, CNAE de organizações religiosas, endereço
+> Jerivá LT 5, Águas Claras Sul, Brasília/DF, CEP 71928-360 — igual ao que já
+> estava registrado aqui. Conferido porque a verificação de negócio da Meta
+> (para o WhatsApp oficial da campanha) compara razão social e endereço campo a
+> campo. O documento a anexar é o **Comprovante de Inscrição e de Situação
+> Cadastral**, gerado no site da Receita.
+
+> [!WARNING]
+> **Quem é o representante legal hoje? #CONFIRMAR.** Um contrato de locação
+> apresentado em 18/12/2026 traz **Sinval Coelho Marinho** como pastor
+> presidente; este cadastro registra **Pr. Moisés Ferreira**, eleito em
+> 19/07/2020 e empossado em 31/10/2020. O contrato aparenta ser anterior a 2020,
+> mas a verificação da Meta pede o representante legal da entidade, então o nome
+> de quem responde hoje precisa vir da secretaria. Liga com a pendência de
+> documentos de sucessão pastoral.
+
+---
+
+## 🏛️ O templo — o que o visitante encontra
+
+| | |
+|---|---|
+| **Ar-condicionado** | Tem |
+| **Espaço para crianças** | Tem, durante o culto, com a salinha de ensino |
+| **Estacionamento** | Não é próprio. Vagas **gratuitas na rua**, em volta do templo |
+| **Acessibilidade** | Entrada, banheiro, assento e vaga acessíveis para cadeira de rodas |
+| **Aro de indução magnética** | #CONFIRMAR — hoje o perfil do Google diz "não tem" |
+| **Sala de amamentação / fraldário** | #CONFIRMAR |
+| **Wi-Fi aberto ao público** | #CONFIRMAR |
+
+> [!NOTE]
+> Confirmado com o cliente em 09/12/2026. No Perfil do Google, só o
+> estacionamento e a acessibilidade puderam ser marcados: na categoria "Igreja
+> Batista" o Google não oferece atributo de ar-condicionado, Wi-Fi nem espaço
+> infantil. **O ar-condicionado e a salinha do culto são bons argumentos para o
+> site e para as publicações** — principalmente para quem visita com criança
+> pequena.
 
 ---
 
@@ -86,7 +129,7 @@ cultos, e passou de 7 pessoas (a própria família) para 25 congregados. Em
 outubro de 2003 mudou do apartamento para um espaço próprio.
 
 Em **19/07/2020**, após processo de sucessão pastoral, a igreja elegeu o
-**Pr. Moisés Gonçalves** como pastor presidente; ele foi empossado em
+**Pr. Moisés Ferreira** como pastor presidente; ele foi empossado em
 **31/10/2020**.
 
 *Continuação da história entre 2003 e 2020:* #CONFIRMAR — a página do site está
@@ -109,7 +152,8 @@ truncada. Vale pedir o texto completo à secretaria e salvar em
 
 | Atributo | Descrição |
 |---|---|
-| Nome | Pr. Moisés Gonçalves |
+| Nome | Pr. Moisés Ferreira |
+| Como assina | **Pr. Moisés Ferreira** — confirmado em 26/12/2026 no Instagram dele, `@moisesgferreira_`, onde o nome de exibição é "Pr. Moisés Ferreira". O "g" do usuário é o Gonçalves do meio; ele não assina com ele. Usar sempre "Pr. Moisés Ferreira" em peça, site, legenda e no assistente do Direct. |
 | Cargo | Pastor presidente da PIBAC desde 31/10/2020 |
 | Formação | Bacharel em Teologia pelo CETEVAP · Escola de Especialistas em Aeronáutica (EEAR) |
 | Trajetória | Militar reformado · 21 anos de ministério pastoral (dado do site, base 2026) |

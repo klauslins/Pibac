@@ -1,0 +1,14 @@
+{
+  "nota": "Paleta propria da campanha Meu Metro Quadrado, amostrada do PDF impresso PIBAC-Meu-Metro-Quadrado-A4. NAO e a paleta institucional da igreja (essa fica em 00_BRAND/tokens/tokens.json). Fonte unica para qualquer peca da campanha: nenhum hex a mao, conforme AGENTS.md 2.11.",
+  "cor": {
+    "navy":        "#032139",
+    "amarelo":     "#FFC300",
+    "amarelo-fosco":"#C79400",
+    "creme":       "#F8F1E6",
+    "branco":      "#FFFFFF",
+    "cinza-rotulo":"#8A97A2",
+    "cinza-apoio": "#44586A",
+    "creme-texto": "#7D6A4C"
+  },
+  "tipografia": { "familia": "Montserrat" }
+}

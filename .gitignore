@@ -21,12 +21,23 @@
 08_MASTERS/
 
 # ── Mídia bruta de captação ────────────────────────────────────────
-# Material de câmera: dezenas de GB, nunca editado diretamente.
-# O que entra no Git é o resultado tratado/editado.
+# Dezenas de GB de foto e vídeo. Nada disso entra no Git: o repositório é
+# público e o acervo vive no SSD. O que o Git guarda é o catálogo
+# (06_MEDIA/acervo.md) e as peças prontas em 05_EXPORTS/.
 06_MEDIA/videos/brutos/
 06_MEDIA/fotos/originais/
+06_MEDIA/fotos/tratadas/
+06_MEDIA/videos/editados/
 06_MEDIA/audio/**/*.wav
 06_MEDIA/audio/**/*.aif
+
+# ── Transcrições de culto ──────────────────────────────────────────
+# Transcrição de culto inteiro carrega nome de membro, pedido de
+# oração e aviso interno. O repositório é público e o histórico é
+# permanente: o bruto fica só no SSD (§2.9). O que for publicável
+# sai daqui à mão para 03_CONTENT/.
+06_MEDIA/audio/transcricoes/*
+!06_MEDIA/audio/transcricoes/.gitkeep
 
 # ── Temporários de software de design ──────────────────────────────
 *.tmp
@@ -54,8 +65,107 @@ venv/
 .env
 .env.local
 
+# ── Fontes de campanha (04_PRODUCTION/*/fontes/) ───────────────────
+# É aqui que cai o material cru de uma peça: foto de membro vinda do
+# WhatsApp, narração, música, prévia de render. O repositório é PÚBLICO
+# e o histórico do Git é permanente — uma foto commitada aqui não se
+# apaga mais (§2.8 e §2.9).
+#
+# A regra é por NEGAÇÃO: tudo em fontes/ fica de fora, e só voltam os
+# tipos que a gente sabe que são seguros. Assim um formato novo (.heic
+# do iPhone, RAW da câmera, .wav de mesa) já nasce bloqueado em vez de
+# escapar porque ninguém lembrou de listar.
+#
+# ATENÇÃO ao .png: ele volta porque fontes/ também guarda logo e
+# lettering. Então NUNCA salve foto de membro como .png aqui — esse é
+# o único buraco desta regra, e é por escolha.
+04_PRODUCTION/**/fontes/**
+!04_PRODUCTION/**/fontes/**/
+!04_PRODUCTION/**/fontes/**/*.psd
+!04_PRODUCTION/**/fontes/**/*.ai
+!04_PRODUCTION/**/fontes/**/*.eps
+!04_PRODUCTION/**/fontes/**/*.fig
+!04_PRODUCTION/**/fontes/**/*.indd
+!04_PRODUCTION/**/fontes/**/*.idml
+!04_PRODUCTION/**/fontes/**/*.aep
+!04_PRODUCTION/**/fontes/**/*.prproj
+!04_PRODUCTION/**/fontes/**/*.prin
+!04_PRODUCTION/**/fontes/**/*.cube
+!04_PRODUCTION/**/fontes/**/*.png
+!04_PRODUCTION/**/fontes/**/*.svg
+!04_PRODUCTION/**/fontes/**/*.md
+!04_PRODUCTION/**/fontes/**/*.txt
+!04_PRODUCTION/**/fontes/**/*.json
+!04_PRODUCTION/**/fontes/**/*.py
+!04_PRODUCTION/**/fontes/**/*.tsx
+!04_PRODUCTION/**/fontes/**/*.ts
+!04_PRODUCTION/**/fontes/**/*.jsx
+!04_PRODUCTION/**/fontes/**/*.css
+!04_PRODUCTION/**/fontes/**/*.html
+!**/.gitkeep
+
+# ── Prévias de render ──────────────────────────────────────────────
+# Saída intermediária, pesada e refeita por script. A peça aprovada
+# vai para 05_EXPORTS/; a prévia não precisa de histórico.
+04_PRODUCTION/**/previas/
+
 # ── Exceções: mantém a estrutura de pastas vazias visível ──────────
 !**/.gitkeep
 
 # Pacote de skill: artefato derivado do SKILL.md
 _META/skills/*.skill
+
+# ── Backup dos fluxos do NextChat ──────────────────────────────────
+# Cópia de segurança dos fluxos do Direct (espaço Instagram Igreja).
+# O NextChat NÃO guarda o conteúdo das versões antigas: o /versions da
+# API devolve só metadado, então uma gravação errada apaga o prompt
+# anterior para sempre. Estes arquivos são a única volta atrás.
+# Ficam só no SSD: o repositório é público e isto é config operacional.
+_META/nextchat/
+
+# ── Vídeo entregue em 05_EXPORTS/ ──────────────────────────────────
+# A regra de 05_EXPORTS/ foi escrita pensando em imagem: peça pronta,
+# leve, que vale ter no histórico. Vídeo entregue não cabe — um corte
+# 4K da campanha dá 500 MB e o GitHub recusa acima de 100 MB (§2.5).
+# O arquivo continua no SSD e em 08_MASTERS/; o que o Git guarda é a
+# pasta, o README e a legenda que acompanham a peça.
+05_EXPORTS/**/*.mp4
+05_EXPORTS/**/*.mov
+05_EXPORTS/**/*.MP4
+05_EXPORTS/**/*.MOV
+05_EXPORTS/**/*.wav
+
+# ── 06_MEDIA/videos/: só o que é leve ──────────────────────────────
+# brutos/ e editados/ já estavam de fora, mas material de câmera também
+# chega solto na raiz de videos/ (foi o caso de "Video Musica dos
+# Adolecentes", 1,8 GB de .MP4 da Osmo). Agora a pasta inteira fica de
+# fora e volta só o que é configuração, não mídia.
+06_MEDIA/videos/**
+!06_MEDIA/videos/**/
+!06_MEDIA/videos/**/*.md
+!06_MEDIA/videos/**/*.cube
+!06_MEDIA/videos/**/*.json
+
+# ── Vídeo em 04_PRODUCTION/ ────────────────────────────────────────
+# Render intermediário de peça em montagem. Pesado e refeito a cada
+# rodada; a peça aprovada vai para 05_EXPORTS/ e o master para
+# 08_MASTERS/. Mesma razão da regra de previas/.
+04_PRODUCTION/**/*.mp4
+04_PRODUCTION/**/*.mov
+
+# ── PSD acima do limite do GitHub ──────────────────────────────────
+# A regra de fontes/ libera .psd porque PSD de peça costuma ser leve.
+# Este passou de 100 MB e o GitHub recusa (§2.5): devia estar em
+# 08_MASTERS/. Fica de fora até alguém movê-lo.
+04_PRODUCTION/se-me-virem-na-igreja-nov-2026/fontes/carrossel-se-me-virem-na-igreja-v5.psd
+
+# ── ._* de novo, por último ────────────────────────────────────────
+# A regra "._*" lá em cima é vencida pelas negações de
+# 04_PRODUCTION/**/fontes/** e de 06_MEDIA/videos/**: no .gitignore a
+# ÚLTIMA regra que casa é a que vale, e "!...*.css" re-inclui o
+# "._tokens.css" que o topo tinha bloqueado. Por isso ela se repete
+# aqui no fim, onde nada mais a sobrescreve.
+# São os arquivos que o macOS cria em disco exFAT. Não são do projeto,
+# e são os mesmos que quebram importação no After Effects.
+._*
+**/._*

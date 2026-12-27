@@ -60,7 +60,8 @@ Se você está com um arquivo na mão e não sabe onde colocar, pergunte:
 | Trabalhar numa arte | `04_PRODUCTION/[campanha]/fontes/` |
 | Salvar a arte finalizada | `05_EXPORTS/[campanha]/social/` |
 | Pegar algo pronto pra postar | `05_EXPORTS/_PUBLISH-READY/` |
-| Jogar as fotos da captação | `06_MEDIA/fotos/originais/` |
+| Jogar as fotos editadas | `06_MEDIA/fotos/tratadas/` |
+| Jogar o RAW da câmera | `06_MEDIA/fotos/originais/` |
 | Mandar algo pra gráfica | `07_IMPRESSOS/` |
 
 ---

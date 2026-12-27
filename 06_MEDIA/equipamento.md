@@ -226,7 +226,8 @@ Quem leva assina a saída e a volta com a responsável.
 - [ ] Microfone com bateria e pareado
 
 ### Depois do culto — no mesmo dia, ou até 24h
-- [ ] Descarregar em `06_MEDIA/fotos/originais/aaaa-mm-dd-evento/`
+- [ ] Descarregar o RAW em `06_MEDIA/fotos/originais/aaaa-mm-dd-evento/`
+- [ ] Exportar o editado para `06_MEDIA/fotos/tratadas/aaaa-mm-dd-evento/`
 - [ ] **Abrir algumas fotos** para confirmar que a cópia terminou inteira
 - [ ] Só então formatar o cartão
 - [ ] Baterias de volta no carregador

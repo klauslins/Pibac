@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Conte-nos o seu momento de obrigado Deus deste ano — A4 deitada</title>
+<style>
+  /* Cor e tipo de 00_BRAND/tokens/tokens.json:
+     cor.marca.primaria #007CC2 · cor.marca.clara #AFD4E9
+     fonte.familia.display 'Archivo Expanded' · fonte.peso.black 900
+     fonte.entrelinha.apertada 1.1 · fonte.tracking.apertado -0.02em */
+  @page { size: A4 landscape; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body { width: 297mm; height: 210mm; }
+  body { position: relative; background: #FFFFFF; -webkit-font-smoothing: antialiased; }
+
+  .frase {
+    position: absolute;
+    left: 12mm; right: 12mm;
+    top: 12mm; bottom: 44mm;        /* 44mm reservados para a marca */
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+
+    font-family: 'Archivo Expanded', Archivo, sans-serif;
+    font-weight: 900;
+    font-size: 22.93mm;                 /* ajustado pelo render ate encher a caixa */
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: #007CC2;
+    text-align: center;
+    text-transform: uppercase;
+  }
+  .frase span { white-space: nowrap; display: block; }
+
+  .marca {
+    position: absolute; left: 0; right: 0; bottom: 13mm;
+    display: flex; flex-direction: column; align-items: center; gap: 5mm;
+  }
+  .fio { width: 52mm; height: 0.5mm; background: #AFD4E9; }
+  .marca img { height: 15mm; display: block; }
+</style>
+</head>
+<body>
+  <div class="frase">
+    <span>Conte-nos</span>
+    <span>o seu</span>
+    <span>momento de</span>
+    <span>&lsquo;obrigado, Deus&rsquo;</span>
+    <span>deste ano.</span>
+  </div>
+  <div class="marca">
+    <div class="fio"></div>
+    <img src="fontes/logo-h-completo-v1.svg" alt="PIBAC">
+  </div>
+</body>
+</html>

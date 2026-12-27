@@ -55,6 +55,37 @@ não é lugar de exposição bíblica completa.
 3. FECHO       convite ou Escritura
 ```
 
+### A fórmula do registro
+
+Quando a legenda é de algo que **já aconteceu**, esta estrutura funciona e é a
+que a PIBAC adotou:
+
+```
+1. EXCLAMAÇÃO EM CAIXA ALTA + emoji       QUE NOITE, IGREJA! 🤍
+2. a lista do que a noite teve            sem verbo, só os elementos
+3. "um pouco do que vivemos no(a)…"       nomeia o culto e repete o afeto
+4. fecho curto e espiritual               uma linha, sem CTA
+```
+
+> **QUE NOITE, IGREJA! 🤍**
+>
+> Louvor, testemunho e o coral da Cristolândia cantando "Eu Sou Livre".
+>
+> Um pouco do que vivemos no nosso Culto de Celebração — e que noite especial!
+>
+> Seguimos juntos, celebrando a liberdade que só Ele dá.
+
+**Registro não leva CTA.** Divulgação fecha com convite — "já combina com a
+família, convida um amigo". Registro fecha com "seguimos juntos". Já
+aconteceu: não há para onde convidar, e "marca alguém" num registro soa como
+peça de divulgação mal colada.
+
+**Não puxe para o literário.** "Tem canção que muda de peso dependendo de quem
+canta" é bonito e está errado de tom — soa distante. A igreja fala quente e
+simples com a própria comunidade.
+
+---
+
 **Exemplo — Missões:**
 
 > **Mês de Missões Nacionais na PIBAC.**

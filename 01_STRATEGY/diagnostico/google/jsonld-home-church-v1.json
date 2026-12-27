@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Church",
+  "name": "Primeira Igreja Batista de Águas Claras",
+  "alternateName": "PIBAC",
+  "description": "Igreja batista em Águas Claras, Brasília/DF, integrante da Convenção Batista Brasileira (CBB) e da Convenção Batista do Planalto Central (CBPC).",
+  "url": "https://www.pibaguasclaras.org.br",
+  "image": "https://static.wixstatic.com/media/8d1ebf_716944ed858449f6bff1a7af4359109a.png",
+  "telephone": "+5561991184691",
+  "email": "contato@pibaguasclaras.org.br",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Jerivá, 5",
+    "addressLocality": "Águas Claras",
+    "addressRegion": "DF",
+    "postalCode": "71928-360",
+    "addressCountry": "BR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -15.8447408,
+    "longitude": -48.0316719
+  },
+  "hasMap": "https://maps.google.com/?cid=3424461281774633885",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Wednesday",
+      "opens": "19:30",
+      "closes": "21:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "09:00",
+      "closes": "11:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "09:00",
+      "closes": "11:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "18:00",
+      "closes": "20:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/pib.aguasclaras",
+    "https://www.facebook.com/pibaguasclarasdf",
+    "https://www.youtube.com/pibactv"
+  ]
+}

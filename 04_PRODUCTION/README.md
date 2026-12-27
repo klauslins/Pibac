@@ -23,7 +23,7 @@ Duas coisas convivem nesta pasta:
 
 ### Templates disponíveis
 
-`post-feed-1x1/` · `carrossel-1x1/` · `story-9x16/` · `reels-9x16/` ·
+`post-feed-1x1/` · `carrossel-1x1/` · `carrossel-4x5/` · `story-9x16/` · `reels-9x16/` ·
 `thumbnail-16x9/` · `cartao-visita/` · `outdoor-14x4/`
 
 Template é base, não entregável: duplique para a pasta da campanha e trabalhe lá.
@@ -45,7 +45,8 @@ Nome da pasta: `assunto-mes-ano`, minúsculo e com hífen.
 |---|---|
 | Export final aprovado | `05_EXPORTS/` |
 | Logo original da marca | `00_BRAND/` *(não edite lá — traga cópia)* |
-| Foto bruta de câmera | `06_MEDIA/fotos/originais/` *(fora do Git)* |
+| Foto editada | `06_MEDIA/fotos/tratadas/` *(fora do Git)* |
+| RAW de câmera | `06_MEDIA/fotos/originais/` *(fora do Git)* |
 | Arquivo acima de 100 MB | `08_MASTERS/` *(fora do Git)* |
 
 ## Como nomear

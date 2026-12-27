@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="fontes/tokens.css">
+<style>
+  @page { size: 1080px 1920px; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    width: 1080px; height: 1920px;
+    position: relative; overflow: hidden;
+    font-family: var(--pibac-fonte-familia-texto);
+    background: var(--pibac-cor-neutra-tinta);
+  }
+
+  .foto {
+    position: absolute; inset: 0;
+    background-image: url('fontes/foto-biblia-joao.jpg');
+    background-size: cover;
+    /* a Biblia ocupa o centro-baixo do quadro: sobe o enquadramento
+       para abrir o topo escuro, que e onde o texto entra */
+    background-position: center 72%;
+  }
+
+  /* escurece o topo sem apagar a Biblia */
+  .veu {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(to bottom,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 94%, transparent) 0%,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 88%, transparent) 26%,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 55%, transparent) 44%,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 10%, transparent) 58%,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 0%, transparent)   70%);
+  }
+
+  .conteudo {
+    position: absolute;
+    top: 250px; left: 88px; right: 88px;
+  }
+
+  .rotulo {
+    font-size: 25px; font-weight: var(--pibac-fonte-peso-semibold);
+    letter-spacing: .26em; text-transform: uppercase;
+    color: var(--pibac-cor-marca-clara);
+  }
+
+  .fio {
+    width: 72px; height: 5px; margin: 26px 0 34px;
+    background: var(--pibac-cor-marca-primaria);
+  }
+
+  h1 {
+    font-family: var(--pibac-fonte-familia-display);
+    font-weight: var(--pibac-fonte-peso-black);
+    font-size: 104px; line-height: .94;
+    letter-spacing: -.005em; text-transform: uppercase;
+    color: var(--pibac-cor-neutra-areia);
+  }
+
+  .referencia {
+    margin-top: 30px;
+    font-size: 33px; font-weight: var(--pibac-fonte-peso-semibold);
+    letter-spacing: .04em;
+    color: var(--pibac-cor-marca-clara);
+  }
+
+  .corpo {
+    margin-top: 40px; max-width: 830px;
+    font-size: 37px; line-height: 1.48;
+    font-weight: var(--pibac-fonte-peso-regular);
+    color: var(--pibac-cor-neutra-areia);
+  }
+  .corpo strong { font-weight: var(--pibac-fonte-peso-semibold); }
+
+  .rodape {
+    position: absolute; left: 88px; right: 88px; bottom: 150px;
+    display: flex; align-items: center; gap: 26px;
+  }
+  .rodape img { height: 56px; width: auto; opacity: .95; }
+  .rodape span {
+    font-size: 25px; letter-spacing: .1em;
+    color: var(--pibac-cor-neutra-areia); opacity: .85;
+  }
+  .sombra-rodape {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 420px;
+    background: linear-gradient(to top, color-mix(in srgb, var(--pibac-cor-neutra-tinta) 85%, transparent), color-mix(in srgb, var(--pibac-cor-neutra-tinta) 0%, transparent));
+  }
+</style>
+</head>
+<body>
+  <div class="foto"></div>
+  <div class="veu"></div>
+  <div class="sombra-rodape"></div>
+
+  <div class="conteudo">
+    <div class="rotulo">Mensagem pastoral</div>
+    <div class="fio"></div>
+    <h1>O Verbo<br>se fez<br>carne</h1>
+    <div class="referencia">João 1:1-14</div>
+    <p class="corpo">
+      Jesus não passou a existir em Belém.<br>
+      Ele é <strong>eterno</strong> — o próprio Deus que se fez
+      carne e habitou entre nós.
+    </p>
+  </div>
+
+  <div class="rodape">
+    <img src="fontes/logo-branco.png" alt="">
+    <span>@pib.aguasclaras</span>
+  </div>
+</body>
+</html>

@@ -12,7 +12,8 @@ atualizado: 2026-09-10
 
 ## O acervo — como está organizado
 
-`fotos/originais/` guarda uma pasta por sessão, nomeada **`aaaa-mm-dd-evento`**:
+`fotos/tratadas/` guarda uma pasta por sessão, nomeada **`aaaa-mm-dd-evento`**.
+`fotos/originais/` é reservada ao RAW da câmera e hoje está vazia:
 
 ```
 2026-09-13-culto-celebracao/
@@ -29,7 +30,15 @@ Os nomes dos arquivos são os da câmera (`AKZ09228.jpg`) e ficam como estão: j
 são minúsculos, sem acento, e preservam a sequência da captação.
 
 > [!IMPORTANT]
-> **Este acervo está fora do Git** (`06_MEDIA/fotos/originais/` no `.gitignore`).
+> **Este acervo está fora do Git.** `06_MEDIA/` inteiro é arquivo de SSD: foto
+> e vídeo, bruto e editado. O Git guarda o **catálogo** (`acervo.md`) e as
+> **peças prontas** (`05_EXPORTS/`).
+>
+> A regra antiga versionava `videos/editados/` via LFS, e funcionava enquanto
+> "editado" era um Reels de 13 MB por semana. Em 19/10/2026 uma só sessão de
+> edição produziu 562 MB — mais da metade da cota gratuita de LFS do GitHub,
+> em material que é export de trabalho, não peça publicada. A regra passou a
+> ser a mesma para foto e vídeo.
 > São 19 GB e o repositório é público — foto de culto tem rosto de gente, e
 > criança só aparece com autorização (`AGENTS.md` §2.8). O acervo vive no SSD.
 
@@ -50,8 +59,9 @@ tudo lá esperando triagem, com a origem registrada em `migracao-2026-09-17.csv`
 | Subpasta | No Git? |
 |---|---|
 | `fotos/tratadas/` | ✅ sim |
-| `fotos/originais/` | 🚫 não — bruto de câmera, fica no SSD |
-| `videos/editados/` | ✅ sim |
+| `fotos/tratadas/` | 🚫 não — acervo editado, fica no SSD |
+| `fotos/originais/` | 🚫 não — RAW de câmera, fica no SSD |
+| `videos/editados/` | 🚫 não — acervo editado, fica no SSD |
 | `videos/motion/` | ✅ sim |
 | `videos/brutos/` | 🚫 não — bruto de câmera, fica no SSD |
 | `audio/narracoes/` | ✅ sim *(exceto `.wav` e `.aif`)* |

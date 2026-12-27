@@ -59,7 +59,7 @@ trabalho missionário de porta em porta no Residencial Araucárias e hoje reúne
 comunidade na Rua Jerivá, nº 5. Organiza a vida em torno de discipulado — PGM,
 EBD, UDF e TADEL como degraus da mesma caminhada — sob a visão de **"ser uma
 igreja de verdadeiros discípulos discipuladores"**. Pastor presidente:
-**Pr. Moisés Gonçalves**, empossado em 31/10/2020.
+**Pr. Moisés Ferreira**, empossado em 31/10/2020.
 
 | | |
 |---|---|

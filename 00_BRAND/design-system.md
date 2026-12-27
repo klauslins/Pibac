@@ -4,7 +4,7 @@ cliente: pibac
 titulo: Design System
 usar_quando: for desenhar qualquer peca da igreja — comece por aqui
 status: rascunho
-atualizado: 2026-09-17
+atualizado: 2026-11-24
 ---
 
 # Design System — PIBAC
@@ -40,6 +40,7 @@ semana: é a decisão registrada, que sobrevive à troca de quem desenha.
 | Escrever um título | [`tipografia/tipografia.md`](tipografia/tipografia.md) |
 | Aplicar o logo | [`logo/logo.md`](logo/logo.md) |
 | Montar a arte de um post | [`grafismos/grafismos.md`](grafismos/grafismos.md) |
+| Montar um carrossel de conteúdo | [`../04_PRODUCTION/templates/carrossel-4x5/`](../04_PRODUCTION/templates/carrossel-4x5/README.md) — modelo com gerador |
 | Codar site, landing ou e-mail | [`tokens/`](tokens/) |
 | Ver tudo aplicado | [`preview.html`](preview.html) — abra no navegador |
 
@@ -133,4 +134,5 @@ cores perde o dado. Some ícone, texto ou posição.
 | Logo em SVG — sigla e nome completo | ✅ texto em contorno nos dois |
 | **Logo em vetor** | ⏳ **o que ainda falta** — sem ele não há impresso grande |
 | Anatomia da peça | ✅ 16/10/2026 — os dois registros e a estrutura do quadro |
+| Modelo de carrossel editorial 4x5 | ✅ 24/11/2026 — em `04_PRODUCTION/templates/carrossel-4x5/`, gerado por `carrossel-psd.py` |
 | Grafismos em arquivo | ⏳ extrair a onda e o bloco do vetor, no Illustrator |

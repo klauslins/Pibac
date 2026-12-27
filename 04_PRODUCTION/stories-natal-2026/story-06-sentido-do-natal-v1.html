@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="fontes/tokens.css">
+<style>
+  @page { size: 1080px 1920px; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    width: 1080px; height: 1920px;
+    position: relative; overflow: hidden;
+    font-family: var(--pibac-fonte-familia-texto);
+    background: var(--pibac-cor-neutra-tinta);
+  }
+
+  .foto {
+    position: absolute; inset: 0;
+    background-image: url('fontes/foto-pastor-pregacao.jpg');
+    background-size: cover;
+    /* mantem o gesto e o rosto no terco superior, liberando a base */
+    background-position: center 22%;
+  }
+
+  /* o texto vive embaixo: escurece a base e um toque no topo */
+  .veu {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(to top,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 96%, transparent) 0%,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 92%, transparent) 30%,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 68%, transparent) 44%,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 18%, transparent) 56%,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 0%, transparent)   66%),
+      linear-gradient(to bottom,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 55%, transparent) 0%,
+        color-mix(in srgb, var(--pibac-cor-neutra-tinta) 0%, transparent) 22%);
+  }
+
+  .topo {
+    position: absolute; top: 250px; left: 88px; right: 88px;
+    display: flex; align-items: center; gap: 26px;
+  }
+  .topo img { height: 56px; width: auto; opacity: .95; }
+
+  .conteudo {
+    position: absolute; left: 88px; right: 88px; bottom: 290px;
+  }
+
+  .rotulo {
+    font-size: 25px; font-weight: var(--pibac-fonte-peso-semibold);
+    letter-spacing: .26em; text-transform: uppercase;
+    color: var(--pibac-cor-marca-clara);
+  }
+
+  .fio {
+    width: 72px; height: 5px; margin: 24px 0 32px;
+    background: var(--pibac-cor-marca-primaria);
+  }
+
+  h1 {
+    font-family: var(--pibac-fonte-familia-display);
+    font-weight: var(--pibac-fonte-peso-black);
+    font-size: 86px; line-height: .95;
+    letter-spacing: -.005em; text-transform: uppercase;
+    color: var(--pibac-cor-neutra-areia);
+  }
+
+  .intro {
+    margin-top: 34px;
+    font-size: 36px; font-weight: var(--pibac-fonte-peso-medio);
+    color: var(--pibac-cor-neutra-areia);
+  }
+
+  ul { list-style: none; margin-top: 22px; }
+  li {
+    position: relative; padding-left: 40px; margin-top: 17px;
+    font-size: 35px; line-height: 1.35;
+    color: var(--pibac-cor-neutra-areia);
+  }
+  li::before {
+    content: ""; position: absolute;
+    left: 0; top: 19px; width: 20px; height: 4px;
+    background: var(--pibac-cor-marca-primaria);
+  }
+  li strong { font-weight: var(--pibac-fonte-peso-semibold); }
+
+  .assinatura {
+    position: absolute; left: 88px; bottom: 170px;
+    font-size: 25px; letter-spacing: .1em;
+    color: var(--pibac-cor-neutra-areia); opacity: .8;
+  }
+</style>
+</head>
+<body>
+  <div class="foto"></div>
+  <div class="veu"></div>
+
+  <div class="topo">
+    <img src="fontes/logo-branco.png" alt="">
+  </div>
+
+  <div class="conteudo">
+    <div class="rotulo">O verdadeiro sentido do Natal</div>
+    <div class="fio"></div>
+    <h1>Jesus<br>veio para</h1>
+    <ul>
+      <li>trazer <strong>luz</strong> ao mundo</li>
+      <li>cumprir a sua <strong>Palavra</strong></li>
+      <li>nos tornar <strong>filhos de Deus</strong></li>
+      <li>habitar conosco, cheio de <strong>graça e de verdade</strong></li>
+    </ul>
+  </div>
+
+  <div class="assinatura">@pib.aguasclaras</div>
+</body>
+</html>

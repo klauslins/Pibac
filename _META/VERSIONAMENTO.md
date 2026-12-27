@@ -63,7 +63,7 @@ git lfs pull        # baixa os arquivos de design de verdade
 |---|---|
 | Documentos (`.md`, `.docx`, `.json`) | `08_MASTERS/` — arquivos >100 MB |
 | Logos e fontes (`00_BRAND/`) | `06_MEDIA/videos/brutos/` |
-| Roteiros e copies (`03_CONTENT/`) | `06_MEDIA/fotos/originais/` |
+| Roteiros e copies (`03_CONTENT/`) | `06_MEDIA/fotos/tratadas/` |
 | Fontes de design via LFS (`.ai`, `.psd`) | Arquivos `._*` do macOS |
 | Exports finais (`05_EXPORTS/`) | Temporários do Adobe (`.idlk`, `.aidb`) |
 

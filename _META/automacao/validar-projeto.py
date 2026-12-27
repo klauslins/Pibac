@@ -95,6 +95,11 @@ ISENTOS = [
     # destruiria a única ordem confiável do acervo.
     "06_MEDIA/fotos/originais/",
     "06_MEDIA/videos/brutos/",
+    # Foto editada. Mantém o nome de câmera de propósito: é ele que liga a
+    # tratada de volta ao bruto correspondente. O entregável versionado é o
+    # que sai em 05_EXPORTS; o acervo editado é etapa intermediária, não peça.
+    "06_MEDIA/fotos/tratadas/",
+    "06_MEDIA/videos/editados/",
 ]
 
 # Artefatos gerados por ferramenta. O nome é definido pela ferramenta e está
@@ -211,8 +216,14 @@ def validar(strict: bool) -> Relatorio:
         if problemas:
             r.erro("nomenclatura", rel, "; ".join(problemas))
 
-        # Versão no nome
-        if f.suffix.lower() in EXT_NORMATIVAS and not re.search(r"-v\d+", f.stem):
+        # Versão no nome. Numa entrega de várias partes — carrossel, sequência
+        # de slides — a versão fica na PASTA e o arquivo carrega só a ordem.
+        # Repetir "-v1" em cada um dos oito slides não informa nada e ainda
+        # esconde a sequência, que é o que importa ali.
+        sequencia = f.stem.isdigit() and re.search(r"-v\d+$", f.parent.name)
+        if (f.suffix.lower() in EXT_NORMATIVAS
+                and not re.search(r"-v\d+", f.stem)
+                and not sequencia):
             sem_versao.append(rel)
 
     for rel in sem_versao:

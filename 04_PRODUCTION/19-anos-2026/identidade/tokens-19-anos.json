@@ -1,0 +1,64 @@
+{
+  "_nota": "Identidade de campanha dos 19 Anos. Válida só para 25/10/2026. Cores medidas nos arquivos de arte (.ai), não estimadas.",
+  "cor": {
+    "campanha": {
+      "azul": {
+        "valor": "#1876A4",
+        "uso": "fundo",
+        "medido_em": "PAINEL_TEMPLO_PIBAC_2026.ai"
+      },
+      "laranja": {
+        "valor": "#FE8100",
+        "uso": "lettering e destaque; NUNCA texto que precise ser lido"
+      },
+      "creme": {
+        "valor": "#E7E9A8",
+        "uso": "estrelas, referência bíblica, texto secundário grande"
+      },
+      "branco": {
+        "valor": "#FFFFFF",
+        "uso": "todo texto informativo — horário, data, endereço"
+      }
+    },
+    "_tecido_camiseta": {
+      "valor": "#4D80AB",
+      "nota": "cor do tecido no mockup, NÃO é cor da identidade"
+    }
+  },
+  "contraste_sobre_azul": {
+    "branco": "5.04:1 — passa AA em texto normal",
+    "creme": "3.99:1 — só texto grande (acima de 24px ou 19px negrito)",
+    "laranja": "2.01:1 — REPROVA em qualquer tamanho; é arte, não texto"
+  },
+  "parentesco": {
+    "matiz_marca": "201.6°",
+    "matiz_campanha": "199.7°",
+    "distancia": "1.9°",
+    "matiz_laranja": "30.5°",
+    "distancia_azul_laranja": "169.2° (complementar = 180°)",
+    "nota": "o azul da campanha é o azul da marca escurecido e levemente dessaturado — mesma família, não outra cor. O laranja é o quase complementar dele, e é por isso que salta."
+  },
+  "validade": {
+    "de": "2026-10-25",
+    "ate": "2026-10-25",
+    "apos": "arquivar; não migrar para 00_BRAND"
+  },
+  "fontes": {
+    "pretty_boy_medium": {
+      "uso": "lockup 19 Anos",
+      "licenca": "demo Fontspring",
+      "decisao": "usar como está — Klaus, 23/10/2026"
+    },
+    "irzuley": {
+      "uso": "só na camiseta v4"
+    },
+    "source_serif_variable": {
+      "uso": "só na camiseta v4",
+      "licenca": "aberta"
+    },
+    "lettering_santificai_vos": {
+      "uso": "arte em curvas",
+      "nota": "não corresponde a nenhuma fonte do arquivo; usar o asset, não redigitar"
+    }
+  }
+}
